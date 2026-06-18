@@ -30,6 +30,6 @@ Proyecto realizado con Selenium, Python aplicando Page Obejt Model (POM).
 - Para instalar pytest-html: pip install pytest-html
 - para instalar webdriver-manager: pip install webdriver-manager
 
-# Ejecucuion
+# Ejecucion
 Ejecución de los test: python -m pytest
 Generación de reporte: pytest tests/test_saucedemo.py -v --html=reports/reporte.html
